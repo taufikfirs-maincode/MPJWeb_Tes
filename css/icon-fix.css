@@ -1,0 +1,84 @@
+/* === FONT AWESOME EMERGENCY FIX === */
+/* Force load Font Awesome if not already loaded */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css");
+
+/* Reset all icon conflicts */
+i[class*="fa-"] {
+  font-style: normal !important;
+  font-variant: normal !important;
+  text-rendering: auto !important;
+  line-height: 1 !important;
+  display: inline-block !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+/* Brand Icons - Explicit Setup */
+.fab,
+.fa-brands,
+.fa-linkedin-in,
+.fa-facebook-f,
+.fa-instagram,
+.fa-twitter {
+  font-family: "Font Awesome 6 Brands" !important;
+  font-weight: 400 !important;
+}
+
+/* Solid Icons - Explicit Setup */
+.fas,
+.fa-solid,
+.fa-envelope,
+.fa-phone,
+.fa-shield {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
+}
+
+/* Social Icon Containers - Force Visibility */
+.director-social i,
+.modern-social-icon i {
+  opacity: 1 !important;
+  visibility: visible !important;
+  color: inherit !important;
+  display: inline-block !important;
+  font-size: inherit !important;
+  line-height: 1 !important;
+}
+
+/* Backup Unicode Characters */
+.fa-linkedin-in::before {
+  content: "\f0e1" !important;
+}
+.fa-facebook-f::before {
+  content: "\f39e" !important;
+}
+.fa-instagram::before {
+  content: "\f16d" !important;
+}
+.fa-twitter::before {
+  content: "\f099" !important;
+}
+.fa-envelope::before {
+  content: "\f0e0" !important;
+}
+.fa-phone::before {
+  content: "\f095" !important;
+}
+.fa-shield::before {
+  content: "\f3ed" !important;
+}
+
+/* Force Icon Display */
+.director-social .social-link,
+.modern-social-icon {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.director-social .social-link i,
+.modern-social-icon i {
+  position: relative !important;
+  z-index: 999 !important;
+}

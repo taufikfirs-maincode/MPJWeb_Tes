@@ -10,402 +10,896 @@
     />
     <link rel="icon" type="image/png" href="assets/MPJ LOGO.png" />
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- SINGLE FONT AWESOME SOURCE - NO CONFLICTS -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <!-- Emergency Icon Fix -->
+    <link rel="stylesheet" href="css/icon-fix.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/index.css?v=2.6" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
   </head>
-  <body class="bg-gray-50 text-gray-800">
+  <body class="bg-gray-50 text-gray-800 font-inter antialiased">
     <div id="preloader">
       <div class="spinner"></div>
     </div>
 
     <nav
       id="mobileMenu"
-      class="fixed top-0 right-0 w-full h-screen bg-gray-900/95 backdrop-blur-sm z-50 transform translate-x-full transition-transform duration-500 ease-in-out"
+      class="fixed top-0 right-0 w-full h-screen bg-gray-900/95 backdrop-blur-lg z-50 transform translate-x-full transition-transform duration-500 ease-in-out"
     >
       <div
         class="container mx-auto px-6 py-8 h-full flex flex-col items-center justify-center"
       >
         <button
           id="closeMenuButton"
-          class="absolute top-8 right-8 text-white focus:outline-none text-3xl"
+          class="absolute top-8 right-8 text-white focus:outline-none text-3xl hover:text-blue-300 transition-colors duration-300"
         >
           <i class="fas fa-times"></i>
         </button>
         <div class="flex flex-col space-y-8 text-center">
-          <a class="mobile-nav-link" href="#">Home</a>
-          <a class="mobile-nav-link" href="#about">Tentang Kami</a>
-          <a class="mobile-nav-link" href="#services">Misi Kami</a>
-          <a class="mobile-nav-link" href="maintain.html">Karir</a>
-          <a
-            class="mobile-nav-link mobile-nav-link-special"
-            href="maintain.html"
+          <a class="mobile-nav-link font-inter font-medium" href="#">Home</a>
+          <a class="mobile-nav-link font-inter font-medium" href="#about"
+            >Tentang Kami</a
           >
-            MPJTeamsApp <i class="fas fa-arrow-right icon-special"></i>
-          </a>
+          <a class="mobile-nav-link font-inter font-medium" href="#services"
+            >Misi Kami</a
+          >
+          <a class="mobile-nav-link font-inter font-medium" href="maintain.html"
+            >Karir</a
+          >
         </div>
       </div>
     </nav>
 
-    <section
-      id="home"
-      class="relative h-screen flex items-end justify-start text-white overflow-hidden"
+    <header
+      id="header"
+      class="fixed top-0 left-0 w-full z-50 transition-all duration-300 ease-in-out backdrop-blur-xl"
     >
-      <header
-        id="header"
-        class="fixed top-0 left-0 w-full z-50 transition-all duration-300"
-      >
-        <div
-          class="container mx-auto flex justify-between items-center py-4 px-6"
-        >
-          <a href="#" class="flex items-center space-x-3">
-            <img alt="Logo MPJ" class="h-12 w-12" src="assets/MPJ LOGO.png" />
-            <div class="flex flex-col">
-              <span
-                class="text-lg font-bold tracking-wider text-white font-heading"
-                >MAHAKAM PRIMA JAYA</span
-              >
-              <span
-                class="text-xs text-amber-400 font-semibold tracking-widest uppercase"
-                >Labour and Security Supply</span
-              >
-            </div>
-          </a>
-          <nav class="hidden md:flex items-center space-x-8">
-            <a class="nav-link-hero active" href="#">Home</a>
-            <a class="nav-link-hero" href="#about">Tentang Kami</a>
-            <a class="nav-link-hero" href="#services">Misi Kami</a>
-            <a class="nav-link-hero" href="maintain.html">Karir</a>
-            <a class="nav-link-hero nav-link-special" href="maintain.html">
-              MPJTeamsApp <i class="fas fa-arrow-right icon-special"></i>
-            </a>
-          </nav>
-          <div class="md:hidden">
-            <button
-              id="mobileMenuButton"
-              class="text-white focus:outline-none text-2xl"
-            >
-              <i class="fas fa-bars"></i>
-            </button>
-          </div>
-        </div>
-      </header>
-
+      <!-- Modern Header Background -->
+      <div class="absolute inset-0 bg-white/10 border-b border-white/20"></div>
       <div
-        class="absolute inset-0 bg-cover bg-center"
-        style="background-image: url('assets/homepage4.jpg')"
+        class="absolute inset-0 bg-gradient-to-r from-blue-600/5 via-transparent to-indigo-600/5"
       ></div>
 
-      <div class="absolute inset-0 hero-overlay"></div>
-
-      <div class="relative z-10 text-left pb-20 px-12">
-        <h1 class="hero-title font-heading leading-tight" data-aos="fade-right">
-          Mitra Profesional untuk
-          <span class="text-amber-400">Sumber Daya Manusia</span> Unggul
-        </h1>
-        <p
-          class="hero-subtitle max-w-2xl"
-          data-aos="fade-right"
-          data-aos-delay="200"
-        >
-          Kami hadir untuk menjawab setiap kebutuhan unik perusahaan Anda dengan
-          layanan outsourcing yang efisien, andal, dan terpercaya.
-        </p>
-        <div
-          class="mt-10 flex flex-col sm:flex-row justify-start items-center gap-4"
-          data-aos="fade-up"
-          data-aos-delay="400"
-        >
-          <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
-          <a href="#about" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="py-20 bg-white overflow-hidden">
-      <div class="container mx-auto px-6">
-        <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-          <div class="lg:w-1/2 w-full" data-aos="fade-right">
+      <div
+        class="container mx-auto flex justify-between items-center py-4 px-6 relative z-10"
+      >
+        <a href="#" class="flex items-center space-x-3 group">
+          <div class="relative">
             <img
-              src="assets/meeting.webp"
-              alt="Tim profesional berdiskusi"
-              class="rounded-xl shadow-2xl object-cover w-full h-full"
-              loading="lazy"
+              alt="Logo MPJ"
+              class="h-12 w-12 transition-transform duration-300 group-hover:scale-110"
+              src="assets/MPJ LOGO.png"
             />
+            <div
+              class="absolute inset-0 bg-blue-400/20 rounded-full blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
           </div>
-          <div
-            class="lg:w-1/2 w-full text-center lg:text-left"
-            data-aos="fade-left"
+          <div class="flex flex-col">
+            <span
+              class="text-lg font-bold tracking-wider text-white font-outfit transition-colors duration-300 group-hover:text-blue-200"
+              >MAHAKAM PRIMA JAYA</span
+            >
+            <span
+              class="text-xs text-amber-400 font-semibold tracking-widest uppercase font-space-grotesk"
+              >Labour and Security Supply</span
+            >
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center space-x-6 lg:space-x-8">
+          <a class="nav-link-hero active font-inter font-medium" href="#"
+            >Home</a
           >
-            <h2 class="section-title">
-              Mengapa <span class="text-amber-600">Mahakam Prima Jaya?</span>
-            </h2>
-            <p class="section-subtitle max-w-2xl mx-auto lg:mx-0">
-              Didirikan pada Maret 2022, PT. Mahakam Prima Jaya mendedikasikan
-              diri sebagai mitra profesional dalam pengadaan, pengelolaan, dan
-              pengembangan Sumber Daya Manusia (SDM) berkualitas untuk mendukung
-              pertumbuhan bisnis domestik dan internasional.
-            </p>
-            <div class="mt-8">
-              <a href="#services" class="btn btn-outline">Lihat Misi Kami</a>
-            </div>
-          </div>
+          <a class="nav-link-hero font-inter font-medium" href="#about"
+            >Tentang Kami</a
+          >
+          <a class="nav-link-hero font-inter font-medium" href="#services"
+            >Misi Kami</a
+          >
+          <a class="nav-link-hero font-inter font-medium" href="maintain.html"
+            >Karir</a
+          >
+        </nav>
+        <div class="md:hidden">
+          <button
+            id="mobileMenuButton"
+            class="text-white focus:outline-none text-2xl p-2 rounded-lg hover:bg-white/10 transition-colors duration-300"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
         </div>
       </div>
-    </section>
+    </header>
 
-    <section id="services" class="py-20 overflow-hidden relative text-white">
-      <div id="particles-js" class="absolute inset-0 z-0"></div>
-
-      <div class="container mx-auto px-6 text-center relative z-10">
-        <h2 class="section-title" data-aos="fade-down">Misi Kami</h2>
-        <p
-          class="section-subtitle !text-gray-300"
-          data-aos="fade-down"
-          data-aos-delay="150"
-        >
-          Menyediakan tenaga kerja yang kompeten sesuai kualifikasi yang
-          dibutuhkan perusahaan Anda.
-        </p>
+    <section
+      id="home"
+      class="relative min-h-screen flex items-center justify-center text-white overflow-hidden"
+    >
+      <!-- Full Image Background -->
+      <div class="absolute inset-0">
         <div
-          class="mt-16 swiper md:grid md:grid-cols-3 md:gap-10"
-          id="services-slider"
+          class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style="background-image: url('assets/KalimantanForest.jpg')"
+        ></div>
+        <!-- Dark overlay for better text readability -->
+        <div class="absolute inset-0 bg-black/40"></div>
+      </div>
+
+      <!-- Content Section -->
+      <div
+        class="relative z-10 container mx-auto px-6 min-h-screen flex items-center"
+      >
+        <div
+          class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center w-full"
         >
-          <div class="swiper-wrapper">
-            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="200">
-              <div class="service-card h-full">
-                <div class="service-icon bg-amber-100 text-amber-600">
-                  <i class="fas fa-users"></i>
+          <!-- Left Content -->
+          <div class="text-left lg:pr-8" data-aos="fade-right">
+            <div class="mb-6">
+              <span
+                class="inline-block px-4 py-2 bg-blue-500/20 text-blue-300 text-sm font-semibold rounded-full backdrop-blur-sm border border-blue-400/30 mb-4"
+              >
+                🚀 PROFESSIONAL WORKFORCE SOLUTIONS
+              </span>
+            </div>
+
+            <h1
+              class="text-5xl lg:text-7xl font-bold leading-tight mb-6 font-outfit tracking-tight"
+            >
+              BEYOND
+              <span
+                class="block bg-gradient-to-r from-amber-400 to-amber-600 bg-clip-text text-transparent"
+              >
+                WORKFORCE
+              </span>
+              <span class="text-blue-300">EXCELLENCE</span>
+            </h1>
+
+            <p
+              class="text-xl text-blue-100 max-w-lg mb-8 leading-relaxed font-inter font-light"
+            >
+              Kami hadir untuk menjawab setiap kebutuhan unik perusahaan Anda
+              dengan layanan outsourcing yang efisien, andal, dan terpercaya.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#contact" class="btn btn-primary group">
+                <span>Fast Send</span>
+                <i
+                  class="fas fa-rocket ml-2 group-hover:translate-x-1 transition-transform"
+                ></i>
+              </a>
+              <a href="#about" class="btn btn-outline glass-effect">
+                <span>Get Receive</span>
+                <i class="fas fa-arrow-down ml-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Content - Floating Cards -->
+          <div class="relative lg:pl-8" data-aos="fade-left">
+            <!-- Main Feature Card -->
+            <div
+              class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20 shadow-2xl mb-6 animate-float"
+            >
+              <div class="flex items-center mb-4">
+                <div
+                  class="w-12 h-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mr-4"
+                >
+                  <i class="fas fa-users text-white text-xl"></i>
                 </div>
-                <h3 class="service-title">Tenaga Kerja Berkualitas</h3>
-                <p class="service-description">
-                  Menyediakan tenaga kerja terlatih, andal, dan berkualitas
-                  tinggi di berbagai bidang.
-                </p>
+                <div>
+                  <h3 class="text-white font-bold text-lg">
+                    Premium Workforce
+                  </h3>
+                  <p class="text-blue-200 text-sm">Hire and Automatically</p>
+                </div>
+              </div>
+              <div class="text-white/80 text-sm mb-4">
+                Professional workforce solutions with quality guaranteed for
+                your business growth.
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-amber-400 font-bold text-2xl"
+                  >350+ Workers</span
+                >
+                <div class="flex -space-x-2">
+                  <img
+                    src="assets/IU1.jpg"
+                    class="w-8 h-8 rounded-full border-2 border-white"
+                    alt="Worker"
+                  />
+                  <img
+                    src="assets/SUZY1.jpg"
+                    class="w-8 h-8 rounded-full border-2 border-white"
+                    alt="Worker"
+                  />
+                  <img
+                    src="assets/KZ1.jpeg"
+                    class="w-8 h-8 rounded-full border-2 border-white"
+                    alt="Worker"
+                  />
+                </div>
               </div>
             </div>
-            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300">
-              <div class="service-card h-full">
-                <div class="service-icon bg-sky-100 text-sky-600">
-                  <i class="fas fa-chart-line"></i>
+
+            <!-- Stats Card -->
+            <div
+              class="bg-gradient-to-r from-amber-500/20 to-amber-600/20 backdrop-blur-lg rounded-2xl p-6 border border-amber-400/30 shadow-xl ml-12 animate-float"
+              style="animation-delay: 0.5s"
+            >
+              <div class="grid grid-cols-2 gap-4">
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-amber-400">2+</div>
+                  <div class="text-white/70 text-sm">Years Experience</div>
                 </div>
-                <h3 class="service-title">Meningkatkan Produktivitas</h3>
-                <p class="service-description">
-                  Mengidentifikasi peluang pengembangan untuk mencapai tingkat
-                  kinerja yang lebih baik.
-                </p>
+                <div class="text-center">
+                  <div class="text-2xl font-bold text-amber-400">99%</div>
+                  <div class="text-white/70 text-sm">Success Rate</div>
+                </div>
               </div>
             </div>
-            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="400">
-              <div class="service-card h-full">
-                <div class="service-icon bg-emerald-100 text-emerald-600">
-                  <i class="fas fa-handshake"></i>
-                </div>
-                <h3 class="service-title">Mitra Terpercaya</h3>
-                <p class="service-description">
-                  Memberikan solusi yang relevan dengan mendengarkan setiap
-                  kebutuhan klien kami.
-                </p>
-              </div>
-            </div>
-            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="500">
-              <div class="service-card h-full">
-                <div class="service-icon bg-rose-100 text-rose-600">
-                  <i class="fas fa-shield-halved"></i>
-                </div>
-                <h3 class="service-title">Keamanan & Kesejahteraan</h3>
-                <p class="service-description">
-                  Memastikan semua tenaga kerja bekerja dalam lingkungan yang
-                  aman dan mendukung.
-                </p>
-              </div>
-            </div>
-            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="600">
-              <div class="service-card h-full">
-                <div class="service-icon bg-indigo-100 text-indigo-600">
-                  <i class="fas fa-lightbulb"></i>
-                </div>
-                <h3 class="service-title">Inovasi Berkelanjutan</h3>
-                <p class="service-description">
-                  Terus berinovasi sesuai perkembangan teknologi dan kebutuhan
-                  pasar yang dinamis.
-                </p>
-              </div>
-            </div>
-            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="700">
-              <div class="service-card h-full">
-                <div class="service-icon bg-slate-100 text-slate-600">
-                  <i class="fas fa-gavel"></i>
-                </div>
-                <h3 class="service-title">Etika Bisnis</h3>
-                <p class="service-description">
-                  Mematuhi semua regulasi hukum yang berlaku dengan transparansi
-                  penuh.
-                </p>
+
+            <!-- Floating Action Card -->
+            <div
+              class="absolute -top-4 -right-4 bg-white/10 backdrop-blur-lg rounded-2xl p-4 border border-white/20 shadow-xl animate-bounce"
+            >
+              <div
+                class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-check text-white text-sm"></i>
               </div>
             </div>
           </div>
-          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div
+        class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white/60 animate-bounce"
+      >
+        <div class="flex flex-col items-center">
+          <span class="text-sm mb-2">Scroll Down</span>
+          <div
+            class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center"
+          >
+            <div
+              class="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"
+            ></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="values" class="py-20 bg-white overflow-hidden">
-      <div class="container mx-auto px-6">
-        <h2 class="section-title text-center" data-aos="fade-down">
-          Nilai-Nilai Kami (M-P-J)
-        </h2>
-        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10 values-grid">
-          <div class="value-card-3d" data-aos="fade-up" data-aos-delay="200">
-            <div class="value-card-3d-inner">
-              <div class="value-card-3d-icon">
+    <section id="about" class="py-20 overflow-hidden relative">
+      <!-- Seamless Layered Background -->
+      <div class="absolute inset-0">
+        <!-- Base layer -->
+        <div
+          class="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50"
+        ></div>
+
+        <!-- Left flowing layer -->
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-white/80 via-blue-50/60 to-transparent"
+        ></div>
+
+        <!-- Right flowing layer -->
+        <div
+          class="absolute inset-0 bg-gradient-to-l from-indigo-100/50 via-transparent to-white/40"
+        ></div>
+
+        <!-- Center blend -->
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-transparent via-blue-50/30 to-transparent"
+        ></div>
+      </div>
+
+      <!-- Enhanced Animated Background Elements -->
+      <div
+        class="absolute top-20 left-10 w-96 h-96 bg-gradient-to-r from-blue-400/15 to-indigo-500/15 rounded-full blur-3xl animate-pulse breathe"
+      ></div>
+      <div
+        class="absolute bottom-10 right-20 w-80 h-80 bg-gradient-to-r from-purple-300/12 to-pink-400/12 rounded-full blur-2xl animate-float drift"
+      ></div>
+      <div
+        class="absolute top-1/2 left-1/3 w-64 h-64 bg-gradient-to-r from-amber-200/8 to-orange-300/8 rounded-full blur-xl animate-bounce glow"
+      ></div>
+
+      <!-- Dynamic Geometric Patterns -->
+      <div
+        class="absolute top-32 right-1/4 w-32 h-32 border border-blue-200/25 rounded-2xl transform rotate-45 animate-spin-slow shimmer"
+      ></div>
+      <div
+        class="absolute bottom-40 left-1/4 w-24 h-24 border-2 border-indigo-300/35 rounded-full animate-pulse breathe"
+      ></div>
+      <div
+        class="absolute top-2/3 right-1/3 w-20 h-20 bg-gradient-to-r from-blue-300/15 to-indigo-400/15 rounded-full animate-bounce drift"
+      ></div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <!-- About Content with Flowing Layout -->
+        <div class="min-h-screen flex items-center">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center w-full mb-20"
+          >
+            <!-- Left Content -->
+            <div class="text-left lg:pr-10" data-aos="fade-right">
+              <div class="mb-6">
+                <span
+                  class="inline-block px-4 py-2 bg-blue-100 text-blue-600 text-sm font-semibold rounded-full border border-blue-200 mb-4"
+                >
+                  💼 ABOUT OUR COMPANY
+                </span>
+              </div>
+
+              <h2
+                class="text-4xl lg:text-6xl font-bold leading-tight mb-6 font-outfit tracking-tight"
+              >
+                HIRE AND
+                <span
+                  class="block bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
+                >
+                  AUTOMATICALLY
+                </span>
+                <span class="text-slate-800">WITH PAYROT</span>
+              </h2>
+
+              <p
+                class="text-lg text-slate-600 max-w-lg mb-8 leading-relaxed font-inter"
+              >
+                Didirikan pada Agustus 2022, PT. Mahakam Prima Jaya mendedikasikan
+                diri sebagai mitra profesional dalam pengadaan, pengelolaan, dan
+                pengembangan SDM berkualitas.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                <a href="#services" class="btn-modern btn-primary">
+                  <i class="fas fa-arrow-right mr-2"></i>
+                  Lihat Misi Kami
+                </a>
+                <a href="#contact" class="btn-modern btn-outline-dark">
+                  <i class="fas fa-phone mr-2"></i>
+                  Hubungi Kami
+                </a>
+              </div>
+
+              <!-- Feature List -->
+              <div class="space-y-4">
+                <div class="flex items-center space-x-3">
+                  <div
+                    class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center"
+                  >
+                    <i class="fas fa-check text-white text-xs"></i>
+                  </div>
+                  <span class="text-slate-700"
+                    >Professional Workforce Solutions</span
+                  >
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div
+                    class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center"
+                  >
+                    <i class="fas fa-check text-white text-xs"></i>
+                  </div>
+                  <span class="text-slate-700"
+                    >Quality Guaranteed Services</span
+                  >
+                </div>
+                <div class="flex items-center space-x-3">
+                  <div
+                    class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center"
+                  >
+                    <i class="fas fa-check text-white text-xs"></i>
+                  </div>
+                  <span class="text-slate-700">24/7 Customer Support</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Content - Modern Image Layout -->
+            <div class="relative lg:pl-10" data-aos="fade-left">
+              <!-- Main Image Card -->
+              <div class="relative bg-white rounded-3xl p-6 shadow-2xl">
                 <img
-                  src="https://cdn3d.iconscout.com/3d/premium/thumb/goal-4035930-3337439.png"
-                  alt="Mastery 3D Icon"
+                  src="assets/meeting.webp"
+                  alt="Tim profesional berdiskusi"
+                  class="rounded-2xl object-cover w-full h-80"
+                  loading="lazy"
                 />
+
+                <!-- Floating Stats Card -->
+                <div
+                  class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-6 shadow-xl border border-slate-100"
+                >
+                  <div class="flex items-center space-x-4">
+                    <div
+                      class="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-500 rounded-xl flex items-center justify-center"
+                    >
+                      <i class="fas fa-chart-line text-white"></i>
+                    </div>
+                    <div>
+                      <div class="text-2xl font-bold text-slate-800">350+</div>
+                      <div class="text-slate-500 text-sm">Active Workers</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating Success Rate -->
+                <div
+                  class="absolute -top-4 -right-4 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl p-4 shadow-xl"
+                >
+                  <div class="text-center">
+                    <div class="text-xl font-bold text-white">99%</div>
+                    <div class="text-blue-100 text-xs">Success Rate</div>
+                  </div>
+                </div>
               </div>
-              <div class="value-card-3d-content">
-                <h3 class="value-card-3d-title">MASTERY (M)</h3>
-                <p class="value-card-3d-description">
-                  Mencapai keunggulan dan terus mengembangkan keahlian untuk
-                  memberikan layanan berkualitas tinggi.
-                </p>
-              </div>
+
+              <!-- Background Decoration -->
+              <div
+                class="absolute -top-8 -right-8 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-indigo-400/20 rounded-full blur-2xl"
+              ></div>
+              <div
+                class="absolute -bottom-8 -left-8 w-24 h-24 bg-gradient-to-r from-amber-400/20 to-orange-400/20 rounded-full blur-xl"
+              ></div>
             </div>
           </div>
+        </div>
 
-          <div class="value-card-3d" data-aos="fade-up" data-aos-delay="300">
-            <div class="value-card-3d-inner">
-              <div class="value-card-3d-icon">
-                <img
-                  src="https://cdn3d.iconscout.com/3d/premium/thumb/agreement-4035939-3337448.png"
-                  alt="Professionalism 3D Icon"
-                />
-              </div>
-              <div class="value-card-3d-content">
-                <h3 class="value-card-3d-title">PROFESIONALISM (P)</h3>
-                <p class="value-card-3d-description">
-                  Bertindak dengan integritas, kompetensi, dan keandalan tinggi
-                  dalam setiap interaksi.
-                </p>
-              </div>
-            </div>
-          </div>
+        <!-- Values Section Integrated -->
+        <div class="border-t border-slate-200 pt-20 relative">
+          <!-- Enhanced Values Background Overlay -->
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-blue-50/40 via-indigo-50/25 to-purple-50/40 rounded-3xl"
+          ></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-transparent via-blue-100/20 to-transparent rounded-3xl"
+          ></div>
+          <div
+            class="absolute top-10 right-10 w-72 h-72 bg-gradient-to-r from-blue-300/8 to-indigo-400/8 rounded-full blur-2xl animate-pulse breathe"
+          ></div>
+          <div
+            class="absolute bottom-10 left-10 w-64 h-64 bg-gradient-to-r from-purple-300/12 to-pink-400/12 rounded-full blur-xl animate-float drift"
+          ></div>
+          <div
+            class="absolute top-1/2 right-1/3 w-48 h-48 bg-gradient-to-r from-amber-200/6 to-orange-300/6 rounded-full blur-lg animate-bounce glow"
+          ></div>
 
-          <div class="value-card-3d" data-aos="fade-up" data-aos-delay="400">
-            <div class="value-card-3d-inner">
-              <div class="value-card-3d-icon">
-                <img
-                  src="https://cdn3d.iconscout.com/3d/premium/thumb/path-4035948-3337457.png"
-                  alt="Journey 3D Icon"
-                />
-              </div>
-            </div>
-            <div class="value-card-3d-content">
-              <h3 class="value-card-3d-title">JOURNEY (J)</h3>
-              <p class="value-card-3d-description">
-                Memandang hubungan dengan klien sebagai perjalanan jangka
-                panjang yang berkelanjutan.
+          <div class="relative z-10">
+            <div class="text-center mb-16" data-aos="fade-down">
+              <span
+                class="inline-block px-6 py-3 bg-blue-100 text-blue-600 text-sm font-semibold rounded-full border border-blue-200 mb-6"
+              >
+                💎 OUR CORE VALUES
+              </span>
+              <h2
+                class="text-4xl lg:text-5xl font-bold leading-tight mb-6 font-heading"
+              >
+                NILAI-NILAI
+                <span
+                  class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
+                >
+                  KAMI (M-P-J)
+                </span>
+              </h2>
+              <p
+                class="text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed"
+              >
+                Tiga pilar fundamental yang menjadi landasan setiap langkah kami
+                dalam memberikan layanan terbaik kepada setiap klien.
               </p>
             </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div
+                class="modern-value-card"
+                data-aos="fade-up"
+                data-aos-delay="200"
+              >
+                <div class="modern-value-card-inner">
+                  <div class="modern-value-icon">
+                    <div
+                      class="icon-bg bg-gradient-to-r from-amber-400 to-orange-500"
+                    >
+                      <i class="fas fa-trophy text-white text-2xl"></i>
+                    </div>
+                  </div>
+                  <div class="modern-value-content">
+                    <h3 class="modern-value-title">MASTERY (M)</h3>
+                    <p class="modern-value-description">
+                      Mencapai keunggulan dan terus mengembangkan keahlian untuk
+                      memberikan layanan berkualitas tinggi yang melampaui
+                      ekspektasi.
+                    </p>
+                    <div class="modern-value-features">
+                      <span class="feature-tag">Excellence</span>
+                      <span class="feature-tag">Innovation</span>
+                      <span class="feature-tag">Quality</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="modern-value-card"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <div class="modern-value-card-inner">
+                  <div class="modern-value-icon">
+                    <div
+                      class="icon-bg bg-gradient-to-r from-blue-500 to-indigo-600"
+                    >
+                      <i class="fas fa-user-tie text-white text-2xl"></i>
+                    </div>
+                  </div>
+                  <div class="modern-value-content">
+                    <h3 class="modern-value-title">PROFESIONALISM (P)</h3>
+                    <p class="modern-value-description">
+                      Bertindak dengan integritas, kompetensi, dan keandalan
+                      tinggi dalam setiap interaksi dan pelayanan kepada klien.
+                    </p>
+                    <div class="modern-value-features">
+                      <span class="feature-tag">Integrity</span>
+                      <span class="feature-tag">Reliability</span>
+                      <span class="feature-tag">Trust</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="modern-value-card"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <div class="modern-value-card-inner">
+                  <div class="modern-value-icon">
+                    <div
+                      class="icon-bg bg-gradient-to-r from-emerald-500 to-green-600"
+                    >
+                      <i class="fas fa-route text-white text-2xl"></i>
+                    </div>
+                  </div>
+                  <div class="modern-value-content">
+                    <h3 class="modern-value-title">JOURNEY (J)</h3>
+                    <p class="modern-value-description">
+                      Memandang hubungan dengan klien sebagai perjalanan jangka
+                      panjang yang berkelanjutan menuju kesuksesan bersama.
+                    </p>
+                    <div class="modern-value-features">
+                      <span class="feature-tag">Partnership</span>
+                      <span class="feature-tag">Growth</span>
+                      <span class="feature-tag">Success</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="directors" class="py-20 bg-gray-50 overflow-hidden">
-      <div class="container mx-auto px-6">
-        <div class="text-center mb-16" data-aos="fade-down">
-          <h2 class="section-title">Jajaran Direksi Kami</h2>
-          <p class="section-subtitle max-w-2xl mx-auto">
-            Dipimpin oleh para profesional berpengalaman yang berdedikasi untuk
-            membawa perusahaan menuju kesuksesan.
-          </p>
-        </div>
-        <div class="flex flex-wrap justify-center gap-6">
+    <section
+      id="services"
+      class="py-20 overflow-hidden relative text-slate-800"
+    >
+      <!-- Seamless Modern Background -->
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-slate-100/80 via-blue-100/60 to-indigo-100/70"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-tl from-purple-100/40 via-transparent to-blue-50/50"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-indigo-50/30 via-transparent to-purple-50/20"
+      ></div>
+
+      <!-- Enhanced Dynamic Floating Elements -->
+      <div
+        class="absolute top-20 left-10 w-80 h-80 bg-gradient-to-r from-blue-400/8 to-cyan-400/10 rounded-full blur-3xl animate-pulse breathe"
+      ></div>
+      <div
+        class="absolute bottom-20 right-20 w-72 h-72 bg-gradient-to-r from-purple-400/12 to-pink-500/10 rounded-full blur-2xl animate-float drift"
+      ></div>
+      <div
+        class="absolute top-1/2 left-1/4 w-96 h-96 bg-gradient-to-r from-indigo-400/6 to-blue-500/8 rounded-full blur-3xl animate-bounce glow"
+      ></div>
+      <div
+        class="absolute top-1/3 right-1/3 w-64 h-64 bg-gradient-to-r from-amber-400/8 to-orange-500/10 rounded-full blur-2xl animate-float shimmer"
+      ></div>
+
+      <!-- Enhanced Geometric Shapes -->
+      <div
+        class="absolute top-32 right-1/4 w-40 h-40 border border-blue-400/15 rounded-3xl transform rotate-12 animate-spin-slow"
+      ></div>
+      <div
+        class="absolute bottom-40 left-1/3 w-28 h-28 border-2 border-purple-500/20 rounded-2xl transform -rotate-12 animate-pulse breathe"
+      ></div>
+      <div
+        class="absolute top-2/3 left-10 w-20 h-20 bg-gradient-to-r from-cyan-400/12 to-blue-500/15 rounded-full animate-bounce glow"
+      ></div>
+
+      <div class="container mx-auto px-6 text-center relative z-10">
+        <!-- Services Content -->
+        <div class="mb-20">
+          <div class="mb-16" data-aos="fade-down">
+            <span
+              class="inline-block px-6 py-3 bg-blue-600/20 text-blue-700 text-sm font-semibold rounded-full backdrop-blur-sm border border-blue-500/30 mb-6"
+            >
+              🎯 OUR MISSION & SERVICES
+            </span>
+            <h2
+              class="text-5xl lg:text-6xl font-bold leading-tight mb-6 font-outfit text-slate-800 tracking-tight"
+            >
+              MISI
+              <span
+                class="block bg-gradient-to-r from-amber-600 to-orange-600 bg-clip-text text-transparent"
+              >
+                KAMI
+              </span>
+            </h2>
+            <p
+              class="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-inter"
+            >
+              Menyediakan tenaga kerja yang kompeten sesuai kualifikasi yang
+              dibutuhkan perusahaan Anda dengan standar profesional tertinggi.
+            </p>
+          </div>
+
           <div
-            class="director-card-container"
-            data-aos="zoom-in"
-            data-aos-delay="200"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+            id="services-grid"
           >
-            <div class="director-card">
-              <div class="director-image-wrapper">
-                <div class="director-image">
-                  <img src="assets/IU1.jpg" alt="Foto CEO" />
-                </div>
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="200">
+              <div
+                class="glass-card-icon bg-gradient-to-r from-amber-400 to-orange-500"
+              >
+                <i class="fas fa-users"></i>
+              </div>
+              <h3 class="glass-card-title">Tenaga Kerja Berkualitas</h3>
+              <p class="glass-card-description">
+                Menyediakan tenaga kerja terlatih, andal, dan berkualitas tinggi
+                di berbagai bidang dengan sertifikasi profesional.
+              </p>
+              <div class="glass-card-stats">
+                <span class="text-amber-400 font-bold">350+ Workers</span>
+              </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="300">
+              <div
+                class="glass-card-icon bg-gradient-to-r from-sky-400 to-blue-500"
+              >
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h3 class="glass-card-title">Meningkatkan Produktivitas</h3>
+              <p class="glass-card-description">
+                Mengidentifikasi peluang pengembangan untuk mencapai tingkat
+                kinerja yang lebih baik dan efisiensi maksimal.
+              </p>
+              <div class="glass-card-stats">
+                <span class="text-sky-400 font-bold">99% Success Rate</span>
+              </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="400">
+              <div
+                class="glass-card-icon bg-gradient-to-r from-emerald-400 to-green-500"
+              >
+                <i class="fas fa-handshake"></i>
+              </div>
+              <h3 class="glass-card-title">Mitra Terpercaya</h3>
+              <p class="glass-card-description">
+                Memberikan solusi yang relevan dengan mendengarkan setiap
+                kebutuhan klien untuk kemitraan jangka panjang.
+              </p>
+              <div class="glass-card-stats">
+                <span class="text-emerald-400 font-bold">3+ Clients</span>
+              </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="500">
+              <div
+                class="glass-card-icon bg-gradient-to-r from-rose-400 to-pink-500"
+              >
+                <i class="fas fa-shield"></i>
+              </div>
+              <h3 class="glass-card-title">Keamanan & Kesejahteraan</h3>
+              <p class="glass-card-description">
+                Memastikan semua tenaga kerja bekerja dalam lingkungan yang aman
+                dan mendukung dengan perlindungan penuh.
+              </p>
+              <div class="glass-card-stats">
+                <span class="text-rose-400 font-bold">100% Safe</span>
+              </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="600">
+              <div
+                class="glass-card-icon bg-gradient-to-r from-indigo-400 to-purple-500"
+              >
+                <i class="fas fa-lightbulb"></i>
+              </div>
+              <h3 class="glass-card-title">Inovasi Berkelanjutan</h3>
+              <p class="glass-card-description">
+                Terus berinovasi sesuai perkembangan teknologi dan kebutuhan
+                pasar yang dinamis untuk solusi terdepan.
+              </p>
+              <div class="glass-card-stats">
+                <span class="text-indigo-400 font-bold">Always Updated</span>
+              </div>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="700">
+              <div
+                class="glass-card-icon bg-gradient-to-r from-slate-400 to-gray-500"
+              >
+                <i class="fas fa-gavel"></i>
+              </div>
+              <h3 class="glass-card-title">Etika Bisnis</h3>
+              <p class="glass-card-description">
+                Mematuhi semua regulasi hukum yang berlaku dengan transparansi
+                penuh dan integritas tinggi dalam setiap tindakan.
+              </p>
+              <div class="glass-card-stats">
+                <span class="text-slate-400 font-bold">100% Legal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Directors Section Integrated -->
+        <div class="border-t border-white/10 pt-20">
+          <div class="text-center mb-16" data-aos="fade-down">
+            <span
+              class="inline-block px-6 py-3 bg-blue-500/20 text-blue-300 text-sm font-semibold rounded-full backdrop-blur-sm border border-blue-400/30 mb-6"
+            >
+              👥 LEADERSHIP TEAM
+            </span>
+            <h2
+              class="text-4xl lg:text-5xl font-bold leading-tight mb-6 font-heading text-white"
+            >
+              DIPIMPIN OLEH
+              <span
+                class="block bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent"
+              >
+                TIM PROFESIONAL
+              </span>
+            </h2>
+            <p class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
+              Para profesional berpengalaman yang berdedikasi membawa perusahaan
+              menuju kesuksesan berkelanjutan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div
+              class="modern-director-card"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="director-image-container">
+                <img
+                  src="assets/IU1.png"
+                  alt="Lee Ji Eun - CEO"
+                  class="director-image"
+                />
               </div>
               <div class="director-info">
                 <h3 class="director-name">Lee Ji Eun</h3>
                 <p class="director-title">Chief Executive Officer</p>
+                <div class="director-stats">
+                  <span class="stat-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>5+ Years</span>
+                  </span>
+                  <span class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <span>Expert</span>
+                  </span>
+                </div>
               </div>
             </div>
-          </div>
-          <div
-            class="director-card-container"
-            data-aos="zoom-in"
-            data-aos-delay="200"
-          >
-            <div class="director-card">
-              <div class="director-image-wrapper">
-                <div class="director-image">
-                  <img src="assets/SUZY1.jpg" alt="Foto CEO" />
-                </div>
+
+            <div
+              class="modern-director-card"
+              data-aos="zoom-in"
+              data-aos-delay="250"
+            >
+              <div class="director-image-container">
+                <img
+                  src="assets/SUZY1.png"
+                  alt="Bae Suzy - President Commissioner"
+                  class="director-image"
+                />
               </div>
               <div class="director-info">
                 <h3 class="director-name">Bae Suzy</h3>
                 <p class="director-title">President Commissioner</p>
+                <div class="director-stats">
+                  <span class="stat-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>7+ Years</span>
+                  </span>
+                  <span class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <span>Leader</span>
+                  </span>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div
-            class="director-card-container"
-            data-aos="zoom-in"
-            data-aos-delay="300"
-          >
-            <div class="director-card">
-              <div class="director-image-wrapper">
-                <div class="director-image">
-                  <img src="assets/KZ1.jpeg" alt="Foto COO" />
-                </div>
+            <div
+              class="modern-director-card"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+            >
+              <div class="director-image-container">
+                <img
+                  src="assets/KZ1.png"
+                  alt="Kazuha - Commissioner"
+                  class="director-image"
+                />
               </div>
               <div class="director-info">
                 <h3 class="director-name">Kazuha</h3>
                 <p class="director-title">Commissioner</p>
+                <div class="director-stats">
+                  <span class="stat-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>4+ Years</span>
+                  </span>
+                  <span class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <span>Strategic</span>
+                  </span>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div
-            class="director-card-container"
-            data-aos="zoom-in"
-            data-aos-delay="400"
-          >
-            <div class="director-card">
-              <div class="director-image-wrapper">
-                <div class="director-image">
-                  <img src="assets/TZ1.jpeg" alt="Foto CFO" />
-                </div>
+            <div
+              class="modern-director-card"
+              data-aos="zoom-in"
+              data-aos-delay="350"
+            >
+              <div class="director-image-container">
+                <img
+                  src="assets/TZ1.png"
+                  alt="Tzuyu - CFO"
+                  class="director-image"
+                />
               </div>
               <div class="director-info">
                 <h3 class="director-name">Tzuyu</h3>
                 <p class="director-title">Chief Financial Officer</p>
+                <div class="director-stats">
+                  <span class="stat-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>6+ Years</span>
+                  </span>
+                  <span class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <span>Finance</span>
+                  </span>
+                </div>
               </div>
             </div>
           </div>
@@ -413,470 +907,1205 @@
       </div>
     </section>
 
-    <section id="stats-section" class="py-20 bg-gray-50 overflow-hidden">
-      <div class="container mx-auto px-6">
-        <div
-          class="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-16"
-        >
-          <div class="lg:w-1/3 w-full flex-shrink-0" data-aos="fade-right">
-            <div class="text-left mb-10">
-              <h2 class="section-title">Terbukti & Terpercaya</h2>
-              <p class="section-subtitle">
-                Pengalaman dan kepercayaan klien adalah pondasi kami.
+    <section id="stats-section" class="py-20 overflow-hidden relative">
+      <!-- Enhanced Modern Background -->
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-blue-50/80 via-indigo-50/60 to-purple-50/70"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-tl from-white/90 via-transparent to-blue-100/50"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-transparent via-indigo-50/40 to-transparent"
+      ></div>
+
+      <!-- Enhanced Floating Decorative Elements -->
+      <div
+        class="absolute top-10 right-10 w-96 h-96 bg-gradient-to-r from-blue-300/12 to-indigo-400/15 rounded-full blur-3xl animate-pulse breathe"
+      ></div>
+      <div
+        class="absolute bottom-10 left-10 w-80 h-80 bg-gradient-to-r from-indigo-300/18 to-purple-400/20 rounded-full blur-2xl animate-float drift"
+      ></div>
+      <div
+        class="absolute top-1/3 left-1/2 w-72 h-72 bg-gradient-to-r from-purple-300/10 to-pink-400/12 rounded-full blur-xl animate-bounce glow"
+      ></div>
+
+      <!-- Enhanced Geometric Patterns -->
+      <div
+        class="absolute top-20 left-1/4 w-36 h-36 border border-blue-400/25 rounded-3xl transform rotate-45 animate-spin-slow"
+      ></div>
+      <div
+        class="absolute bottom-20 right-1/4 w-28 h-28 border-2 border-indigo-500/35 rounded-2xl transform -rotate-12 animate-pulse shimmer"
+      ></div>
+      <div
+        class="absolute top-2/3 right-10 w-24 h-24 bg-gradient-to-r from-blue-300/20 to-indigo-400/20 rounded-full animate-bounce"
+      ></div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <!-- Stats & Gallery Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+          <!-- Left Content -->
+          <div class="text-left" data-aos="fade-right">
+            <div class="mb-8">
+              <span
+                class="inline-block px-6 py-3 bg-blue-100 text-blue-600 text-sm font-semibold rounded-full border border-blue-200 mb-6"
+              >
+                📊 OUR ACHIEVEMENTS
+              </span>
+              <h2
+                class="text-4xl lg:text-6xl font-bold leading-tight mb-6 font-heading"
+              >
+                TERBUKTI &
+                <span
+                  class="block bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
+                >
+                  TERPERCAYA
+                </span>
+              </h2>
+              <p class="text-lg text-slate-600 leading-relaxed mb-8">
+                Pengalaman dan kepercayaan klien adalah pondasi kuat dalam
+                membangun reputasi profesional kami.
               </p>
             </div>
 
-            <div class="main-stat-vertical-container">
-              <div class="main-stat-vertical-circle">
-                <span
-                  class="main-stat-vertical-number stat-number"
-                  data-target="2"
-                  >0</span
-                >
+            <!-- Main Stats -->
+            <div class="grid grid-cols-2 gap-6 mb-8">
+              <div class="modern-stat-card">
+                <div class="stat-icon">
+                  <i class="fas fa-calendar-alt text-blue-500"></i>
+                </div>
+                <div class="stat-content">
+                  <h3 class="stat-number" data-target="2">0</h3>
+                  <p class="stat-label">Years Experience</p>
+                  <span class="stat-sublabel"
+                    >Membangun keunggulan sejak 2022</span
+                  >
+                </div>
               </div>
-              <div class="main-stat-vertical-label">
-                <h3 class="font-bold text-xl text-gray-800">
-                  Tahun Pengalaman
-                </h3>
-                <p class="text-gray-500">Membangun keunggulan sejak 2023.</p>
+
+              <div class="modern-stat-card">
+                <div class="stat-icon">
+                  <i class="fas fa-users text-emerald-500"></i>
+                </div>
+                <div class="stat-content">
+                  <h3 class="stat-number" data-target="350">0</h3>
+                  <p class="stat-label">Active Workers</p>
+                  <span class="stat-sublabel"
+                    >Tenaga kerja terampil & profesional</span
+                  >
+                </div>
+              </div>
+
+              <div class="modern-stat-card">
+                <div class="stat-icon">
+                  <i class="fas fa-briefcase text-amber-500"></i>
+                </div>
+                <div class="stat-content">
+                  <h3 class="stat-number" data-target="3">0</h3>
+                  <p class="stat-label">Happy Clients</p>
+                  <span class="stat-sublabel"
+                    >Kepercayaan yang berkelanjutan</span
+                  >
+                </div>
+              </div>
+
+              <div class="modern-stat-card">
+                <div class="stat-icon">
+                  <i class="fas fa-chart-line text-purple-500"></i>
+                </div>
+                <div class="stat-content">
+                  <h3 class="stat-number" data-target="99">0</h3>
+                  <p class="stat-label">Success Rate</p>
+                  <span class="stat-sublabel">Tingkat keberhasilan tinggi</span>
+                </div>
               </div>
             </div>
 
-            <hr class="my-8 border-gray-200" />
+            <!-- CTA Button -->
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#contact" class="btn-modern btn-primary">
+                <i class="fas fa-phone mr-2"></i>
+                Hubungi Kami Sekarang
+              </a>
+              <a href="#services" class="btn-modern btn-outline-dark">
+                <i class="fas fa-arrow-right mr-2"></i>
+                Lihat Layanan Kami
+              </a>
+            </div>
+          </div>
 
-            <div class="flex flex-col items-start gap-6">
-              <div class="secondary-stat-item-small">
-                <i class="fas fa-briefcase secondary-stat-icon-small"></i>
-                <div>
-                  <h3
-                    class="secondary-stat-number-small stat-number"
-                    data-target="3"
-                  >
-                    0
-                  </h3>
-                  <p class="secondary-stat-label-small">Klien</p>
-                </div>
-              </div>
-              <div class="secondary-stat-item-small">
-                <i class="fas fa-users secondary-stat-icon-small"></i>
-                <div>
-                  <div class="stat-number-wrapper">
-                    <h3
-                      class="secondary-stat-number-small stat-number"
-                      data-target="250"
-                    >
-                      0
-                    </h3>
-                    <span class="secondary-stat-number-small plus-sign">+</span>
+          <!-- Right Gallery -->
+          <div class="relative" data-aos="fade-left">
+            <div class="modern-gallery-container">
+              <div class="swiper gallery-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="modern-gallery-slide">
+                      <img
+                        src="assets/a8.jpg"
+                        alt="Galeri Perusahaan 1"
+                        class="gallery-image"
+                      />
+                      <div class="gallery-overlay">
+                        <div class="gallery-content">
+                          <h4 class="gallery-title">Professional Team</h4>
+                          <p class="gallery-description">
+                            Tim profesional kami bekerja dengan dedikasi tinggi
+                          </p>
+                        </div>
+                      </div>
+                    </div>
                   </div>
-                  <p class="secondary-stat-label-small">
-                    Tenaga Kerja Terampil
-                  </p>
+                  <div class="swiper-slide">
+                    <div class="modern-gallery-slide">
+                      <img
+                        src="assets/a2.jpg"
+                        alt="Galeri Perusahaan 2"
+                        class="gallery-image"
+                      />
+                      <div class="gallery-overlay">
+                        <div class="gallery-content">
+                          <h4 class="gallery-title">Quality Services</h4>
+                          <p class="gallery-description">
+                            Layanan berkualitas untuk kepuasan klien
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="modern-gallery-slide">
+                      <img
+                        src="assets/a4.jpg"
+                        alt="Galeri Perusahaan 3"
+                        class="gallery-image"
+                      />
+                      <div class="gallery-overlay">
+                        <div class="gallery-content">
+                          <h4 class="gallery-title">Modern Workplace</h4>
+                          <p class="gallery-description">
+                            Lingkungan kerja yang modern dan nyaman
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="modern-gallery-slide">
+                      <img
+                        src="assets/a5.jpg"
+                        alt="Galeri Perusahaan 4"
+                        class="gallery-image"
+                      />
+                      <div class="gallery-overlay">
+                        <div class="gallery-content">
+                          <h4 class="gallery-title">Team Collaboration</h4>
+                          <p class="gallery-description">
+                            Kolaborasi tim yang efektif dan produktif
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="modern-gallery-slide">
+                      <img
+                        src="assets/a6.jpg"
+                        alt="Galeri Perusahaan 5"
+                        class="gallery-image"
+                      />
+                      <div class="gallery-overlay">
+                        <div class="gallery-content">
+                          <h4 class="gallery-title">Excellence Standard</h4>
+                          <p class="gallery-description">
+                            Standar keunggulan dalam setiap layanan
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="modern-gallery-slide">
+                      <img
+                        src="assets/a7.jpg"
+                        alt="Galeri Perusahaan 6"
+                        class="gallery-image"
+                      />
+                      <div class="gallery-overlay">
+                        <div class="gallery-content">
+                          <h4 class="gallery-title">Future Ready</h4>
+                          <p class="gallery-description">
+                            Siap menghadapi tantangan masa depan
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+              </div>
+            </div>
+
+            <!-- Floating Stats -->
+            <div class="gallery-floating-stat gallery-floating-top">
+              <div class="text-center">
+                <div class="text-2xl font-bold text-blue-600">99%</div>
+                <div class="text-slate-500 text-sm">Client Satisfaction</div>
+              </div>
+            </div>
+
+            <div class="gallery-floating-stat gallery-floating-bottom">
+              <div class="flex items-center space-x-3">
+                <div
+                  class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center"
+                >
+                  <i class="fas fa-check text-white text-sm"></i>
+                </div>
+                <div>
+                  <div class="text-lg font-bold text-slate-800">Verified</div>
+                  <div class="text-slate-500 text-xs">Quality Assured</div>
                 </div>
               </div>
             </div>
           </div>
+        </div>
 
-          <div class="lg:w-2/3 w-full" data-aos="fade-left">
-            <div class="swiper gallery-slider">
-              <div class="swiper-wrapper">
+        <!-- Clients Section Integrated -->
+        <div class="border-t border-slate-200 pt-20 mb-20">
+          <div class="text-center mb-12" data-aos="fade-up">
+            <span
+              class="inline-block px-6 py-3 bg-blue-100 text-blue-600 text-sm font-semibold rounded-full border border-blue-200 mb-6"
+            >
+              🤝 TRUSTED PARTNERS
+            </span>
+            <h3 class="text-2xl lg:text-4xl font-bold text-slate-800 mb-4">
+              Dipercaya oleh
+              <span
+                class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
+                >Perusahaan Terkemuka</span
+              >
+            </h3>
+            <p class="text-slate-600 max-w-2xl mx-auto">
+              Bergabunglah dengan perusahaan-perusahaan besar yang telah
+              mempercayakan kebutuhan SDM mereka kepada kami.
+            </p>
+          </div>
+
+          <div
+            class="modern-client-logos mb-16"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            <div class="client-logo-item">
+              <img src="assets/kpc.png" alt="Logo KPC" />
+              <div class="logo-overlay">
+                <span class="logo-name">KPC Group</span>
+              </div>
+            </div>
+            <div class="client-logo-item">
+              <img src="assets/pama.png" alt="Logo PAMA" />
+              <div class="logo-overlay">
+                <span class="logo-name">PAMA Corporation</span>
+              </div>
+            </div>
+            <div class="client-logo-item">
+              <img src="assets/amm.jpeg" alt="Logo AMM" />
+              <div class="logo-overlay">
+                <span class="logo-name">AMM Industries</span>
+              </div>
+            </div>
+            <div class="client-logo-item">
+              <img src="assets/kpm.png" alt="Logo KPM" />
+              <div class="logo-overlay">
+                <span class="logo-name">KPM Holdings</span>
+              </div>
+            </div>
+            <div class="client-logo-item">
+              <img src="assets/dh.webp" alt="Logo DH" />
+              <div class="logo-overlay">
+                <span class="logo-name">DH Group</span>
+              </div>
+            </div>
+            <div class="client-logo-item">
+              <img src="assets/BNI.png" alt="Logo BNI" />
+              <div class="logo-overlay">
+                <span class="logo-name">Bank BNI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-6"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="trust-indicator">
+              <div class="trust-icon">
+                <i class="fas fa-shield text-blue-500"></i>
+              </div>
+              <h4 class="trust-title">Trusted Partnership</h4>
+              <p class="trust-description">
+                Kemitraan terpercaya dengan standar internasional
+              </p>
+            </div>
+            <div class="trust-indicator">
+              <div class="trust-icon">
+                <i class="fas fa-award text-amber-500"></i>
+              </div>
+              <h4 class="trust-title">Quality Certified</h4>
+              <p class="trust-description">
+                Bersertifikat dengan jaminan kualitas terbaik
+              </p>
+            </div>
+            <div class="trust-indicator">
+              <div class="trust-icon">
+                <i class="fas fa-handshake text-emerald-500"></i>
+              </div>
+              <h4 class="trust-title">Long-term Commitment</h4>
+              <p class="trust-description">
+                Komitmen jangka panjang untuk kesuksesan bersama
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonials Section Integrated -->
+        <div
+          class="bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 rounded-3xl p-12 relative overflow-hidden"
+        >
+          <!-- Enhanced Background Elements -->
+          <div
+            class="absolute inset-0 bg-gradient-to-tl from-purple-900/40 via-transparent to-blue-800/30 rounded-3xl"
+          ></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-transparent via-indigo-800/20 to-slate-900/50 rounded-3xl"
+          ></div>
+
+          <!-- Dynamic Floating Elements -->
+          <div
+            class="absolute top-10 right-10 w-64 h-64 bg-gradient-to-r from-blue-400/15 to-cyan-500/15 rounded-full blur-3xl animate-pulse"
+          ></div>
+          <div
+            class="absolute bottom-10 left-10 w-56 h-56 bg-gradient-to-r from-purple-400/20 to-pink-500/20 rounded-full blur-2xl animate-float"
+          ></div>
+          <div
+            class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-gradient-to-r from-indigo-400/10 to-blue-500/10 rounded-full blur-3xl animate-bounce"
+          ></div>
+
+          <!-- Geometric Patterns -->
+          <div
+            class="absolute top-20 left-1/4 w-32 h-32 border border-blue-300/20 rounded-2xl transform rotate-12 animate-spin-slow"
+          ></div>
+          <div
+            class="absolute bottom-20 right-1/4 w-24 h-24 border-2 border-purple-400/30 rounded-full animate-pulse"
+          ></div>
+          <div
+            class="absolute top-1/3 right-10 w-20 h-20 bg-gradient-to-r from-cyan-400/20 to-blue-500/20 rounded-full animate-bounce"
+          ></div>
+
+          <div class="relative z-10">
+            <div class="text-center mb-16" data-aos="fade-down">
+              <span
+                class="inline-block px-6 py-3 bg-blue-500/20 text-blue-300 text-sm font-semibold rounded-full backdrop-blur-sm border border-blue-400/30 mb-6"
+              >
+                💬 CLIENT TESTIMONIALS
+              </span>
+              <h2
+                class="text-4xl lg:text-5xl font-bold leading-tight mb-6 font-heading text-white"
+              >
+                APA KATA
+                <span
+                  class="block bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent"
+                >
+                  KLIEN KAMI
+                </span>
+              </h2>
+              <p
+                class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed"
+              >
+                Kami bangga dapat memberikan layanan terbaik yang diakui dan
+                dipercaya oleh para mitra bisnis kami.
+              </p>
+            </div>
+
+            <div
+              class="swiper modern-testimonials-slider"
+              id="testimonials-slider"
+            >
+              <div class="swiper-wrapper pb-20">
                 <div class="swiper-slide">
-                  <img
-                    src="assets/a8.jpg"
-                    alt="Galeri Perusahaan 1"
-                    class="gallery-slide-image"
-                  />
+                  <div class="modern-testimonial-card">
+                    <div class="testimonial-content">
+                      <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                      </div>
+                      <p class="testimonial-text">
+                        Kerja sama dengan Mahakam Prima Jaya sangat memuaskan.
+                        Mereka menyediakan tenaga kerja yang profesional dan
+                        sesuai dengan kualifikasi yang kami butuhkan. Tim yang
+                        sangat responsif dan profesional!
+                      </p>
+                      <div class="testimonial-rating">
+                        <div class="stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-text">4.5/5</span>
+                      </div>
+                    </div>
+                    <div class="testimonial-author">
+                      <img
+                        src="assets/GOEUN1.jpg"
+                        alt="Kim Go Eun"
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4 class="author-name">Kim Go Eun</h4>
+                        <p class="author-position">President Commissioner</p>
+                        <p class="author-company">Samsung Group</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
+
                 <div class="swiper-slide">
-                  <img
-                    src="assets/a2.jpg"
-                    alt="Galeri Perusahaan 2"
-                    class="gallery-slide-image"
-                  />
+                  <div class="modern-testimonial-card">
+                    <div class="testimonial-content">
+                      <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                      </div>
+                      <p class="testimonial-text">
+                        Proses rekrutmen menjadi jauh lebih efisien sejak kami
+                        menggunakan jasa MPJ. Tim mereka sangat memahami
+                        kebutuhan industri kami dan memberikan kandidat-kandidat
+                        terbaik dengan kualitas tinggi.
+                      </p>
+                      <div class="testimonial-rating">
+                        <div class="stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-text">5.0/5</span>
+                      </div>
+                    </div>
+                    <div class="testimonial-author">
+                      <img
+                        src="assets/SRM1.jpg"
+                        alt="Lee Saerom"
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4 class="author-name">Lee Saerom</h4>
+                        <p class="author-position">Chief Operating Officer</p>
+                        <p class="author-company">Hyundai Corporation</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
+
                 <div class="swiper-slide">
-                  <img
-                    src="assets/a4.jpg"
-                    alt="Galeri Perusahaan 3"
-                    class="gallery-slide-image"
-                  />
+                  <div class="modern-testimonial-card">
+                    <div class="testimonial-content">
+                      <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                      </div>
+                      <p class="testimonial-text">
+                        Mempercayakan pengelolaan sebagian SDM kami kepada
+                        Mahakam Prima Jaya adalah keputusan strategis yang
+                        tepat. Ini memungkinkan kami untuk lebih fokus pada
+                        bisnis inti dengan peace of mind.
+                      </p>
+                      <div class="testimonial-rating">
+                        <div class="stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-text">4.0/5</span>
+                      </div>
+                    </div>
+                    <div class="testimonial-author">
+                      <img
+                        src="assets/PHRT1.jpg"
+                        alt="Pharita"
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4 class="author-name">Pharita</h4>
+                        <p class="author-position">General Manager</p>
+                        <p class="author-company">LG Electronics</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
+
                 <div class="swiper-slide">
-                  <img
-                    src="assets/a5.jpg"
-                    alt="Galeri Perusahaan 4"
-                    class="gallery-slide-image"
-                  />
-                </div>
-                <div class="swiper-slide">
-                  <img
-                    src="assets/a6.jpg"
-                    alt="Galeri Perusahaan 5"
-                    class="gallery-slide-image"
-                  />
-                </div>
-                <div class="swiper-slide">
-                  <img
-                    src="assets/a7.jpg"
-                    alt="Galeri Perusahaan 6"
-                    class="gallery-slide-image"
-                  />
+                  <div class="modern-testimonial-card">
+                    <div class="testimonial-content">
+                      <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                      </div>
+                      <p class="testimonial-text">
+                        Layanan outsourcing dari MPJ sangat membantu efisiensi
+                        operasional perusahaan kami. Tim profesional yang handal
+                        dan sistem yang terorganisir dengan baik membuat kami
+                        sangat puas dengan kerjasama ini.
+                      </p>
+                      <div class="testimonial-rating">
+                        <div class="stars">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-text">5.0/5</span>
+                      </div>
+                    </div>
+                    <div class="testimonial-author">
+                      <img
+                        src="assets/NY1.jpg"
+                        alt="Im Nayeon"
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4 class="author-name">Im Nayeon</h4>
+                        <p class="author-position">Operations Manager</p>
+                        <p class="author-company">SK Group</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div class="swiper-pagination"></div>
-              <div class="swiper-button-prev"></div>
-              <div class="swiper-button-next"></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="testimonials" class="py-20 bg-gray-50 overflow-hidden">
-      <div class="container mx-auto px-6">
+    <section id="contact" class="py-20 overflow-hidden relative">
+      <!-- Enhanced Modern Background -->
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-slate-50/80 via-blue-50/60 to-indigo-100/70"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-tl from-white/80 via-transparent to-blue-100/60"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-transparent via-indigo-50/50 to-transparent"
+      ></div>
+
+      <!-- Enhanced Floating Elements -->
+      <div
+        class="absolute top-20 right-20 w-88 h-88 bg-gradient-to-r from-blue-300/15 to-indigo-400/18 rounded-full blur-3xl animate-pulse breathe"
+      ></div>
+      <div
+        class="absolute bottom-20 left-20 w-96 h-96 bg-gradient-to-r from-indigo-300/20 to-purple-400/22 rounded-full blur-2xl animate-float drift"
+      ></div>
+      <div
+        class="absolute top-1/3 left-1/2 w-72 h-72 bg-gradient-to-r from-purple-300/12 to-pink-400/15 rounded-full blur-xl animate-bounce glow"
+      ></div>
+
+      <!-- Enhanced Geometric Decorations -->
+      <div
+        class="absolute top-32 left-1/4 w-40 h-40 border border-blue-400/25 rounded-3xl transform rotate-45 animate-spin-slow"
+      ></div>
+      <div
+        class="absolute bottom-32 right-1/4 w-32 h-32 border-2 border-indigo-500/35 rounded-2xl transform -rotate-12 animate-pulse shimmer"
+      ></div>
+      <div
+        class="absolute top-2/3 right-16 w-28 h-28 bg-gradient-to-r from-blue-400/12 to-indigo-500/15 rounded-full animate-bounce glow"
+      ></div>
+
+      <div class="container mx-auto px-6 relative z-10">
         <div class="text-center mb-16" data-aos="fade-down">
-          <h2 class="section-title">Apa Kata Klien Kami</h2>
-          <p class="section-subtitle max-w-2xl mx-auto">
-            Kami bangga dapat memberikan layanan terbaik yang diakui oleh para
-            mitra kami.
-          </p>
-        </div>
-
-        <div class="swiper" id="testimonials-slider">
-          <div class="swiper-wrapper pb-20">
-            <div class="swiper-slide">
-              <div class="testimonial-card-final">
-                <div class="testimonial-content-final">
-                  <i class="fas fa-quote-left testimonial-quote-icon-final"></i>
-                  <p class="testimonial-text-final">
-                    Kerja sama dengan Mahakam Prima Jaya sangat memuaskan.
-                    Mereka menyediakan tenaga kerja yang profesional dan sesuai
-                    dengan kualifikasi yang kami butuhkan. Sangat responsif!
-                  </p>
-                  <div class="testimonial-stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star-half-alt"></i>
-                  </div>
-                </div>
-                <div class="testimonial-author-final">
-                  <img
-                    src="assets/GOEUN1.jpg"
-                    alt="Foto Klien Im Nayeon"
-                    class="testimonial-avatar-final"
-                  />
-                  <div class="testimonial-author-info-final">
-                    <h4 class="testimonial-name-final">Kim Go Eun</h4>
-                    <p class="testimonial-company-final">
-                      President Commissioner, Samsung Group
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-card-final">
-                <div class="testimonial-content-final">
-                  <i class="fas fa-quote-left testimonial-quote-icon-final"></i>
-                  <p class="testimonial-text-final">
-                    Proses rekrutmen menjadi jauh lebih efisien sejak kami
-                    menggunakan jasa MPJ. Tim mereka sangat memahami kebutuhan
-                    industri kami dan memberikan kandidat-kandidat terbaik.
-                  </p>
-                  <div class="testimonial-stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                  </div>
-                </div>
-                <div class="testimonial-author-final">
-                  <img
-                    src="assets/SRM1.jpg"
-                    alt="Foto Klien Lee Saerom"
-                    class="testimonial-avatar-final"
-                  />
-                  <div class="testimonial-author-info-final">
-                    <h4 class="testimonial-name-final">Lee Saerom</h4>
-                    <p class="testimonial-company-final">
-                      COO, Hyundai Corporation
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-card-final">
-                <div class="testimonial-content-final">
-                  <i class="fas fa-quote-left testimonial-quote-icon-final"></i>
-                  <p class="testimonial-text-final">
-                    Mempercayakan pengelolaan sebagian SDM kami kepada Mahakam
-                    Prima Jaya adalah keputusan strategis yang tepat. Ini
-                    memungkinkan kami untuk lebih fokus pada bisnis inti.
-                  </p>
-                  <div class="testimonial-stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="far fa-star"></i>
-                  </div>
-                </div>
-                <div class="testimonial-author-final">
-                  <img
-                    src="assets/PHRT1.jpg"
-                    alt="Foto Klien Hwang Yeji"
-                    class="testimonial-avatar-final"
-                  />
-                  <div class="testimonial-author-info-final">
-                    <h4 class="testimonial-name-final">
-                      Pharita Boonpakdeethaveeyod
-                    </h4>
-                    <p class="testimonial-company-final">
-                      Manager, LG Electronics
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="testimonial-card-final">
-                <div class="testimonial-content-final">
-                  <i class="fas fa-quote-left testimonial-quote-icon-final"></i>
-                  <p class="testimonial-text-final">
-                    Mempercayakan pengelolaan sebagian SDM kami kepada Mahakam
-                    Prima Jaya adalah keputusan strategis yang tepat. Ini
-                    memungkinkan kami untuk lebih fokus pada bisnis inti.
-                  </p>
-                  <div class="testimonial-stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                  </div>
-                </div>
-                <div class="testimonial-author-final">
-                  <img
-                    src="assets/NY1.jpg"
-                    alt="Foto Klien Hwang Yeji"
-                    class="testimonial-avatar-final"
-                  />
-                  <div class="testimonial-author-info-final">
-                    <h4 class="testimonial-name-final">Im Nayeon</h4>
-                    <p class="testimonial-company-final">
-                      Manager, LG Electronics
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="clients" class="py-12 bg-gray-50">
-      <div class="container mx-auto px-6">
-        <h3
-          class="text-center text-xl font-semibold text-gray-500 mb-8"
-          data-aos="fade-up"
-        >
-          Dipercaya oleh Perusahaan Terkemuka
-        </h3>
-        <div class="client-logos" data-aos="fade-up" data-aos-delay="150">
-          <img src="assets/kpc.png" alt="Logo Klien A" />
-          <img src="assets/pama.png" alt="Logo Klien B" />
-          <img src="assets/amm.jpeg" alt="Logo Klien C" />
-          <img src="assets/kpm.png" alt="Logo Klien D" />
-          <img src="assets/dh.webp" alt="Logo Klien E" />
-          <img src="assets/BNI.png" alt="Logo Klien F" />
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="py-20 bg-white overflow-hidden">
-      <div class="container mx-auto px-6">
-        <div class="text-center mb-12" data-aos="fade-down">
-          <h2 class="section-title">Lokasi & Kontak</h2>
-          <p class="section-subtitle">
-            Temukan kami di peta atau hubungi kami melalui informasi di bawah.
-          </p>
-        </div>
-        <div class="flex flex-col lg:flex-row items-center gap-8">
-          <div class="lg:w-1/3 w-full h-full" data-aos="fade-right">
-            <img
-              src="assets/mpj-kantor.jpg"
-              alt="Kantor MPJ"
-              class="rounded-xl shadow-lg object-cover w-full h-[450px]"
-            />
-          </div>
-          <div
-            class="lg:w-2/3 w-full h-[450px] rounded-xl overflow-hidden shadow-2xl shadow-gray-300/30"
-            data-aos="fade-left"
+          <span
+            class="inline-block px-6 py-3 bg-blue-100 text-blue-600 text-sm font-semibold rounded-full border border-blue-200 mb-6"
           >
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.4728424745267!2d117.56187657371802!3d0.7540051632039177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x320bbf5791a329ad%3A0xe1ff6b01d8535fa0!2sPT.%20Mahakam%20Prima%20Jaya!5e0!3m2!1sen!2sid!4v1752477539319!5m2!1sen!2sid"
-              width="100%"
-              height="100%"
-              style="border: 0"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
+            📍 GET IN TOUCH
+          </span>
+          <h2
+            class="text-4xl lg:text-6xl font-bold leading-tight mb-6 font-heading"
+          >
+            LOKASI &
+            <span
+              class="block bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"
             >
-            </iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="py-20 bg-white">
-      <div class="container mx-auto px-6">
-        <div class="text-center mb-16" data-aos="fade-down">
-          <h2 class="section-title">Pertanyaan Umum</h2>
-          <p class="section-subtitle max-w-2xl mx-auto">
-            Menemukan jawaban cepat untuk pertanyaan umum tentang layanan kami.
+              KONTAK
+            </span>
+          </h2>
+          <p class="text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
+            Temukan kami di peta atau hubungi kami melalui informasi kontak di
+            bawah ini untuk konsultasi lebih lanjut.
           </p>
         </div>
-        <div class="max-w-3xl mx-auto" data-aos="fade-up">
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>Apa saja jenis tenaga kerja yang disediakan?</span>
-              <i class="fas fa-chevron-down faq-icon"></i>
-            </button>
-            <div class="faq-answer">
-              <p>
-                Kami menyediakan berbagai jenis tenaga kerja terampil, mulai
-                dari staf administrasi, driver sarana, helper, hingga petugas
-                keamanan yang telah melalui proses seleksi dan pelatihan ketat
-                sesuai standar industri.
-              </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+          <!-- Left Content - Office Image -->
+          <div class="relative" data-aos="fade-right">
+            <div class="modern-office-card">
+              <img
+                src="assets/mpj-kantor.jpg"
+                alt="Kantor MPJ"
+                class="office-image"
+              />
+              <div class="office-overlay">
+                <div class="office-info">
+                  <h3 class="office-title">Head Office</h3>
+                  <p class="office-description">PT. Mahakam Prima Jaya</p>
+                  <div class="office-status" id="office-status">
+                    <span class="status-indicator" id="status-indicator"></span>
+                    <span class="status-text" id="status-text">Open Now</span>
+                  </div>
+                  <div class="office-hours" id="office-hours">
+                    <small class="text-slate-400"
+                      >Mon-Fri: 08:00-16:00 | Sat: 08:00-12:00</small
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Cards */
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+              <div class="contact-info-card">
+                <div class="contact-icon">
+                  <i class="fas fa-phone text-blue-500"></i>
+                </div>
+                <div class="contact-details">
+                  <h4 class="contact-title">Phone</h4>
+                  <p class="contact-value">(021) 123-4567</p>
+                </div>
+              </div>
+              <div class="contact-info-card">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope text-emerald-500"></i>
+                </div>
+                <div class="contact-details">
+                  <h4 class="contact-title">Email</h4>
+                  <p class="contact-value">info@mahakamprimajaya.com</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Address Card -->
+            <div class="contact-info-card mt-4">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt text-amber-500"></i>
+              </div>
+              <div class="contact-details">
+                <h4 class="contact-title">Address</h4>
+                <p class="contact-value">
+                  Jl. Mulawarman RT 25, Sepaso, Bengalon, Kab. Kutai Timur,
+                  Kalimantan Timur
+                </p>
+              </div>
             </div>
           </div>
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>Bagaimana proses rekrutmen di PT. Mahakam Prima Jaya?</span>
-              <i class="fas fa-chevron-down faq-icon"></i>
-            </button>
-            <div class="faq-answer">
-              <p>
-                Proses kami dimulai dari pemahaman mendalam akan kebutuhan
-                klien, dilanjutkan dengan penyaringan kandidat, wawancara, tes
-                kompetensi, dan pemeriksaan latar belakang. Kami hanya
-                menyajikan kandidat yang paling sesuai dengan kriteria Anda.
-              </p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">
-              <span
-                >Apakah ada masa percobaan untuk tenaga kerja yang
-                ditempatkan?</span
+          <!-- Right Content - Map -->
+          <div class="relative" data-aos="fade-left">
+            <div class="modern-map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.4728424745267!2d117.56187657371802!3d0.7540051632039177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x320bbf5791a329ad%3A0xe1ff6b01d8535fa0!2sPT.%20Mahakam%20Prima%20Jaya!5e0!3m2!1sen!2sid!4v1752477539319!5m2!1sen!2sid"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                class="map-iframe"
               >
-              <i class="fas fa-chevron-down faq-icon"></i>
-            </button>
-            <div class="faq-answer">
-              <p>
-                Untuk saat ini belum tersedia, namun kami terus mengevaluasi
-                kebijakan ini untuk masa depan.
-              </p>
+              </iframe>
+
+              <!-- Map Overlay -->
+              <div class="map-overlay">
+                <div class="map-info">
+                  <h4 class="map-title">Visit Our Office</h4>
+                  <p class="map-description">Click to get directions</p>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <footer class="bg-gray-900 text-gray-300">
-      <div class="container mx-auto px-6 pt-16 pb-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-          <div class="md:col-span-2 lg:col-span-1">
-            <a href="#" class="flex items-center space-x-3 mb-5">
-              <img alt="Logo MPJ" class="h-12 w-12" src="assets/MPJ LOGO.png" />
-              <span
-                class="text-xl font-bold tracking-wider text-white font-heading"
-                >MAHAKAM PRIMA JAYA</span
-              >
-            </a>
-            <p class="text-sm text-gray-400 leading-relaxed">
-              Mitra profesional dalam pengadaan, pengelolaan, dan pengembangan
-              SDM berkualitas untuk mendukung pertumbuhan bisnis Anda.
-            </p>
-          </div>
-
-          <div>
-            <h3 class="footer-title">Navigasi</h3>
-            <ul class="mt-4 space-y-3">
-              <li><a href="#about" class="footer-link">Tentang Kami</a></li>
-              <li><a href="#services" class="footer-link">Misi Kami</a></li>
-              <li><a href="#values" class="footer-link">Nilai Kami</a></li>
-              <li><a href="#contact" class="footer-link">Hubungi Kami</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="footer-title">Hubungi Kami</h3>
-            <ul class="mt-4 space-y-4 text-sm">
-              <li class="flex items-start gap-3">
-                <i class="fas fa-map-marker-alt w-4 pt-1 text-amber-400"></i>
-                <span
-                  >Jl. Awang Long RT 02, Sepaso, Bengalon, Kab. Kutai Timur,
-                  Kalimantan Timur</span
+            <!-- Floating Contact CTA -->
+            <div
+              class="absolute -top-6 -right-6 bg-white/90 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-white/20"
+            >
+              <div class="text-center">
+                <div
+                  class="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-xl flex items-center justify-center mx-auto mb-3"
                 >
-              </li>
-              <li class="flex items-start gap-3">
-                <i class="fas fa-phone w-4 pt-1 text-amber-400"></i>
-                <span>(021) 123-4567</span>
-              </li>
-              <li class="flex items-start gap-3">
-                <i class="fas fa-envelope w-4 pt-1 text-amber-400"></i>
-                <span>info@mahakamprimajaya.com</span>
-              </li>
-            </ul>
-          </div>
+                  <i class="fas fa-comments text-white"></i>
+                </div>
+                <h4 class="font-bold text-slate-800 mb-2">Need Help?</h4>
+                <a href="#" class="btn-modern btn-sm">Contact Us</a>
+              </div>
+            </div>
 
-          <div>
-            <h3 class="footer-title">Ikuti Kami</h3>
-            <p class="text-sm text-gray-400 mt-4 mb-4">
-              Dapatkan info terbaru dari kami melalui sosial media.
-            </p>
-            <div class="flex space-x-4">
-              <a href="#" class="social-icon"
-                ><i class="fab fa-facebook-f"></i
-              ></a>
-              <a href="#" class="social-icon"
-                ><i class="fab fa-instagram"></i
-              ></a>
-              <a href="#" class="social-icon"
-                ><i class="fab fa-linkedin-in"></i
-              ></a>
-              <a href="#" class="social-icon"><i class="fab fa-x"></i></a>
+            <!-- Operating Hours -->
+            <div
+              class="absolute -bottom-6 -left-6 bg-white/90 backdrop-blur-lg rounded-2xl p-4 shadow-2xl border border-white/20"
+            >
+              <div class="flex items-center space-x-3">
+                <div
+                  class="w-8 h-8 rounded-full flex items-center justify-center"
+                  id="map-status-indicator"
+                >
+                  <i class="fas fa-clock text-white text-sm"></i>
+                </div>
+                <div>
+                  <div
+                    class="text-sm font-bold text-slate-800"
+                    id="map-status-text"
+                  >
+                    Open Now
+                  </div>
+                  <div class="text-xs text-slate-500" id="map-office-hours">
+                    Mon-Fri: 8AM-4PM | Sat: 8AM-12PM
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
+        <!-- FAQ Section Integrated -->
         <div
-          class="mt-12 pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center"
+          class="bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 rounded-3xl p-12 relative overflow-hidden"
         >
-          <p
-            class="text-sm text-gray-500 text-center sm:text-left mb-4 sm:mb-0"
+          <!-- Enhanced Background Elements -->
+          <div
+            class="absolute inset-0 bg-gradient-to-tl from-purple-900/40 via-transparent to-blue-800/30 rounded-3xl"
+          ></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-transparent via-indigo-800/20 to-slate-900/50 rounded-3xl"
+          ></div>
+
+          <!-- Dynamic Floating Elements -->
+          <div
+            class="absolute top-10 right-10 w-68 h-68 bg-gradient-to-r from-blue-400/15 to-cyan-500/15 rounded-full blur-3xl animate-pulse"
+          ></div>
+          <div
+            class="absolute bottom-10 left-10 w-60 h-60 bg-gradient-to-r from-purple-400/20 to-pink-500/20 rounded-full blur-2xl animate-float"
+          ></div>
+          <div
+            class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-84 h-84 bg-gradient-to-r from-indigo-400/10 to-blue-500/10 rounded-full blur-3xl animate-bounce"
+          ></div>
+
+          <!-- Geometric Patterns -->
+          <div
+            class="absolute top-20 left-1/4 w-36 h-36 border border-blue-300/20 rounded-2xl transform rotate-12 animate-spin-slow"
+          ></div>
+          <div
+            class="absolute bottom-20 right-1/4 w-28 h-28 border-2 border-purple-400/30 rounded-full animate-pulse"
+          ></div>
+          <div
+            class="absolute top-1/3 right-10 w-24 h-24 bg-gradient-to-r from-cyan-400/20 to-blue-500/20 rounded-full animate-bounce"
+          ></div>
+
+          <div class="relative z-10">
+            <div class="text-center mb-16" data-aos="fade-down">
+              <span
+                class="inline-block px-6 py-3 bg-blue-500/20 text-blue-300 text-sm font-semibold rounded-full backdrop-blur-sm border border-blue-400/30 mb-6"
+              >
+                ❓ FREQUENTLY ASKED QUESTIONS
+              </span>
+              <h2
+                class="text-4xl lg:text-5xl font-bold leading-tight mb-6 font-heading text-white"
+              >
+                PERTANYAAN
+                <span
+                  class="block bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent"
+                >
+                  UMUM
+                </span>
+              </h2>
+              <p
+                class="text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed"
+              >
+                Menemukan jawaban cepat untuk pertanyaan umum tentang layanan
+                dan sistem kerja kami.
+              </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+              <div class="modern-faq-item">
+                <button class="modern-faq-question">
+                  <span>Apa saja jenis tenaga kerja yang disediakan?</span>
+                  <div class="faq-icon-wrapper">
+                    <i class="fas fa-plus faq-icon"></i>
+                  </div>
+                </button>
+                <div class="modern-faq-answer">
+                  <div class="faq-answer-content">
+                    <p>
+                      Kami menyediakan berbagai jenis tenaga kerja terampil dan
+                      profesional, mulai dari staf administrasi, driver sarana,
+                      helper, hingga petugas keamanan yang telah melalui proses
+                      seleksi dan pelatihan ketat sesuai standar industri
+                      terkini dengan sertifikasi yang valid.
+                    </p>
+                    <div class="faq-tags">
+                      <span class="faq-tag">Administration</span>
+                      <span class="faq-tag">Security</span>
+                      <span class="faq-tag">Drivers</span>
+                      <span class="faq-tag">Helpers</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modern-faq-item">
+                <button class="modern-faq-question">
+                  <span
+                    >Bagaimana proses rekrutmen di PT. Mahakam Prima Jaya?</span
+                  >
+                  <div class="faq-icon-wrapper">
+                    <i class="fas fa-plus faq-icon"></i>
+                  </div>
+                </button>
+                <div class="modern-faq-answer">
+                  <div class="faq-answer-content">
+                    <p>
+                      Proses kami dimulai dari pemahaman mendalam akan kebutuhan
+                      klien, dilanjutkan dengan penyaringan kandidat yang ketat,
+                      wawancara terstruktur, tes kompetensi komprehensif, dan
+                      pemeriksaan latar belakang. Kami hanya menyajikan kandidat
+                      yang paling sesuai dengan kriteria Anda.
+                    </p>
+                    <div class="faq-process">
+                      <div class="process-step">
+                        <i class="fas fa-search"></i>
+                        <span>Screening</span>
+                      </div>
+                      <div class="process-step">
+                        <i class="fas fa-comments"></i>
+                        <span>Interview</span>
+                      </div>
+                      <div class="process-step">
+                        <i class="fas fa-tasks"></i>
+                        <span>Testing</span>
+                      </div>
+                      <div class="process-step">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Selection</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modern-faq-item">
+                <button class="modern-faq-question">
+                  <span
+                    >Apakah ada masa percobaan untuk tenaga kerja yang
+                    ditempatkan?</span
+                  >
+                  <div class="faq-icon-wrapper">
+                    <i class="fas fa-plus faq-icon"></i>
+                  </div>
+                </button>
+                <div class="modern-faq-answer">
+                  <div class="faq-answer-content">
+                    <p>
+                      Untuk saat ini belum tersedia sistem masa percobaan, namun
+                      kami terus mengevaluasi dan mengembangkan kebijakan ini
+                      untuk implementasi di masa depan guna memberikan
+                      fleksibilitas yang lebih baik kepada klien.
+                    </p>
+                    <div class="faq-note">
+                      <i class="fas fa-info-circle"></i>
+                      <span
+                        >Policy akan diupdate secara berkala sesuai kebutuhan
+                        pasar</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="modern-faq-item">
+                <button class="modern-faq-question">
+                  <span>Bagaimana sistem pembayaran dan kontrak kerja?</span>
+                  <div class="faq-icon-wrapper">
+                    <i class="fas fa-plus faq-icon"></i>
+                  </div>
+                </button>
+                <div class="modern-faq-answer">
+                  <div class="faq-answer-content">
+                    <p>
+                      Kami menyediakan sistem pembayaran yang fleksibel dengan
+                      kontrak kerja yang transparan dan sesuai dengan regulasi
+                      ketenagakerjaan. Pembayaran dapat dilakukan secara bulanan
+                      atau sesuai kesepakatan dengan terms yang jelas.
+                    </p>
+                    <div class="faq-features">
+                      <div class="feature-item">
+                        <i class="fas fa-shield text-green-400"></i>
+                        <span>Legal Compliance</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="fas fa-handshake text-blue-400"></i>
+                        <span>Flexible Terms</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="fas fa-file-contract text-amber-400"></i>
+                        <span>Clear Contract</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact CTA -->
+            <div
+              class="text-center mt-16"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div
+                class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20 max-w-2xl mx-auto"
+              >
+                <h3 class="text-2xl font-bold text-white mb-4">
+                  Masih Ada Pertanyaan Lain?
+                </h3>
+                <p class="text-blue-100 mb-6">
+                  Tim customer service kami siap membantu Anda 24/7
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                  <a href="#contact" class="btn-modern btn-primary">
+                    <i class="fas fa-phone mr-2"></i>
+                    Hubungi Kami
+                  </a>
+                  <a
+                    href="mailto:info@mahakamprimajaya.com"
+                    class="btn-modern btn-outline-light"
+                  >
+                    <i class="fas fa-envelope mr-2"></i>
+                    Send Email
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="relative overflow-hidden">
+      <!-- Modern Footer Background -->
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-tl from-purple-900/40 via-transparent to-blue-800/30"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-transparent via-indigo-800/20 to-slate-900/50"
+      ></div>
+
+      <!-- Animated Background Elements -->
+      <div
+        class="absolute top-10 right-10 w-96 h-96 bg-gradient-to-r from-blue-400/10 to-cyan-500/10 rounded-full blur-3xl animate-pulse"
+      ></div>
+      <div
+        class="absolute bottom-10 left-10 w-80 h-80 bg-gradient-to-r from-purple-400/15 to-pink-500/15 rounded-full blur-2xl animate-float"
+      ></div>
+      <div
+        class="absolute top-1/2 left-1/3 w-64 h-64 bg-gradient-to-r from-indigo-400/8 to-blue-500/8 rounded-full blur-xl animate-bounce"
+      ></div>
+
+      <!-- Geometric Patterns -->
+      <div
+        class="absolute top-20 left-1/4 w-32 h-32 border border-blue-400/20 rounded-3xl transform rotate-45 animate-spin-slow"
+      ></div>
+      <div
+        class="absolute bottom-20 right-1/4 w-24 h-24 border-2 border-indigo-500/30 rounded-2xl transform -rotate-12 animate-pulse"
+      ></div>
+
+      <div class="container mx-auto px-6 pt-20 pb-8 relative z-10">
+        <!-- Main Footer Content -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"
+        >
+          <!-- Company Info -->
+          <div class="md:col-span-2 lg:col-span-1">
+            <div class="modern-footer-card">
+              <a href="#" class="flex items-center space-x-3 mb-6 group">
+                <div class="relative">
+                  <img
+                    alt="Logo MPJ"
+                    class="h-12 w-12 transition-transform duration-300 group-hover:scale-110"
+                    src="assets/MPJ LOGO.png"
+                  />
+                  <div
+                    class="absolute inset-0 bg-blue-400/20 rounded-full blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                  ></div>
+                </div>
+                <span
+                  class="text-xl font-bold tracking-wider text-white font-outfit"
+                  >MAHAKAM PRIMA JAYA</span
+                >
+              </a>
+              <p class="text-blue-100 leading-relaxed mb-6">
+                Mitra profesional dalam pengadaan, pengelolaan, dan pengembangan
+                SDM berkualitas untuk mendukung pertumbuhan bisnis Anda.
+              </p>
+
+              <!-- Business Status -->
+              <div
+                class="bg-white/10 backdrop-blur-lg rounded-2xl p-4 border border-white/20"
+              >
+                <div class="flex items-center space-x-3">
+                  <div
+                    class="w-8 h-8 rounded-full flex items-center justify-center"
+                    id="footer-status-indicator"
+                  >
+                    <i class="fas fa-clock text-white text-sm"></i>
+                  </div>
+                  <div>
+                    <div
+                      class="text-sm font-bold text-white"
+                      id="footer-status-text"
+                    >
+                      Open Now
+                    </div>
+                    <div class="text-xs text-blue-200">
+                      Mon-Fri: 8AM-4PM | Sat: 8AM-12PM
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation -->
+          <div>
+            <div class="modern-footer-card">
+              <h3 class="modern-footer-title">
+                <i class="fas fa-compass text-amber-400 mr-2"></i>
+                Navigasi
+              </h3>
+              <ul class="mt-6 space-y-4">
+                <li>
+                  <a href="#about" class="modern-footer-link">Tentang Kami</a>
+                </li>
+                <li>
+                  <a href="#services" class="modern-footer-link">Misi Kami</a>
+                </li>
+                <li>
+                  <a href="#values" class="modern-footer-link">Nilai Kami</a>
+                </li>
+                <li>
+                  <a href="karir.html" class="modern-footer-link">Karir</a>
+                </li>
+                <li>
+                  <a href="#contact" class="modern-footer-link">Hubungi Kami</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <div class="modern-footer-card">
+              <h3 class="modern-footer-title">
+                <i class="fas fa-phone text-amber-400 mr-2"></i>
+                Hubungi Kami
+              </h3>
+              <ul class="mt-6 space-y-4">
+                <li>
+                  <div class="modern-contact-item">
+                    <div class="contact-icon-wrapper">
+                      <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <span
+                      >Jl. Mulawarman RT 25, Sepaso, Bengalon, Kab. Kutai Timur,
+                      Kalimantan Timur</span
+                    >
+                  </div>
+                </li>
+                <li>
+                  <div class="modern-contact-item">
+                    <div class="contact-icon-wrapper">
+                      <i class="fas fa-phone"></i>
+                    </div>
+                    <span>(021) 123-4567</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="modern-contact-item">
+                    <div class="contact-icon-wrapper">
+                      <i class="fas fa-envelope"></i>
+                    </div>
+                    <span>info@mahakamprimajaya.com</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <div class="modern-footer-card">
+              <h3 class="modern-footer-title">
+                <i class="fas fa-share text-amber-400 mr-2"></i>
+                Ikuti Kami
+              </h3>
+              <p class="text-blue-100 mt-6 mb-6">
+                Dapatkan info terbaru dari kami melalui sosial media.
+              </p>
+              <div class="flex space-x-3">
+                <a href="#" class="modern-social-icon">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="modern-social-icon">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="modern-social-icon">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="modern-social-icon">
+                  <i class="fab fa-twitter"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="modern-footer-bottom">
+          <div
+            class="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10"
           >
-            © <span id="currentYear"></span> PT. Mahakam Prima Jaya. All Rights
-            Reserved.
-          </p>
-          <div class="flex items-center space-x-6 text-sm text-gray-500">
-            <a href="#" class="hover:text-amber-400 transition-colors"
-              >Privacy Policy</a
-            >
-            <a href="#" class="hover:text-amber-400 transition-colors"
-              >Terms of Service</a
-            >
+            <div class="flex flex-col sm:flex-row justify-between items-center">
+              <p class="text-blue-200 text-center sm:text-left mb-4 sm:mb-0">
+                © <span id="currentYear"></span> PT. Mahakam Prima Jaya. All
+                Rights Reserved.
+              </p>
+              <div class="flex items-center space-x-6 text-sm">
+                <a href="#" class="modern-footer-policy-link">Privacy Policy</a>
+                <a href="#" class="modern-footer-policy-link"
+                  >Terms of Service</a
+                >
+                <div class="flex items-center space-x-2 text-blue-200">
+                  <i class="fas fa-shield text-green-400"></i>
+                  <span class="text-xs">SSL Secured</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -892,6 +2121,7 @@
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
     <script>
       AOS.init({
         duration: 800,
@@ -899,6 +2129,6 @@
         offset: 50,
       });
     </script>
-    <script src="js/index.js"></script>
+    <script src="js/index.js?v=2.7"></script>
   </body>
 </html>

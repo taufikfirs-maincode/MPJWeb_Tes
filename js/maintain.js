@@ -3,7 +3,7 @@
 document.addEventListener("DOMContentLoaded", function () {
     // --- Countdown Timer ---
     // SET YOUR LAUNCH DATE AND TIME HERE!
-    const launchDate = new Date("Dec 31, 2025 23:59:00").getTime();
+    const launchDate = new Date("Jul 31, 2026 23:59:00").getTime();
 
     const countdownFunction = setInterval(function () {
         const now = new Date().getTime();
